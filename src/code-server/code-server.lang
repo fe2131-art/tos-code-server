@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the code-server TOS 7 Docker application.
+# File name MUST be: code-server.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server 是为 TerraMaster NAS 打造的开源浏览器版 VS Code：在浏览器中编辑文件、使用集成终端并安装扩展。基于 code-server 官方容器镜像打包（MIT 许可证），单个容器即是完整安装，无需外部数据库。TOS 数据文件夹是主目录和工作区，文件、设置与扩展都保存在那里；请将该文件夹与 NAS 的其他数据一起备份并妥善保管。默认启用密码登录，且未打包任何默认或固定密码：首次启动时生成的随机密码位于数据文件夹内的 .config/code-server/config.yaml 中，在那里读取即可登录，也可在该文件中修改后重启应用。该密码可完全访问此容器和数据文件夹的编辑器与终端，且通过普通 HTTP 提供服务，因此请仅在可信局域网中使用，切勿暴露到互联网；扩展从 Open VSX 安装，可能会从互联网获取数据。"
+
+[zh-hk]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server 是為 TerraMaster NAS 打造的開源瀏覽器版 VS Code：在瀏覽器中編輯檔案、使用整合終端機並安裝擴充功能。基於 code-server 官方容器映像打包（MIT 授權），單個容器即是完整安裝，無需外部資料庫。TOS 資料資料夾是主目錄和工作區，檔案、設定與擴充功能都保存在那裡；請將該資料夾與 NAS 的其他資料一起備份並妥善保管。預設啟用密碼登入，且未打包任何預設或固定密碼：首次啟動時產生的隨機密碼位於資料資料夾內的 .config/code-server/config.yaml 中，在那裡讀取即可登入，也可在該檔案中修改後重新啟動應用程式。該密碼可完全存取此容器和資料資料夾的編輯器與終端機，且透過普通 HTTP 提供服務，因此請僅在可信區域網路中使用，切勿暴露到網際網路；擴充功能從 Open VSX 安裝，可能會從網際網路取得資料。"
+
+[en-us]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server is open-source VS Code in the browser for your TerraMaster NAS: edit files, use the integrated terminal and install extensions from your web browser. Packaged from the official code-server container image (MIT license), a single container is a complete installation with no external database needed. The TOS data folder is the home directory and workspace, holding your files, settings and extensions; back it up with the rest of your NAS data and keep it private. Password login is on by default and no default or fixed password is packaged: on first start a random password is generated in .config/code-server/config.yaml inside the data folder — read it there to log in, or change it in that file and restart the app. The password gives full editor and terminal access to this container and the data folder over plain HTTP, so use it only on a trusted LAN and never expose it to the internet; extensions install from Open VSX and may fetch data from the internet."
+
+[ko-kr]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server는 TerraMaster NAS를 위한 오픈소스 브라우저 VS Code입니다. 웹 브라우저에서 파일을 편집하고 통합 터미널을 사용하며 확장 기능을 설치할 수 있습니다. code-server 공식 컨테이너 이미지(MIT 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. TOS 데이터 폴더가 홈 디렉터리이자 작업 공간으로, 파일과 설정, 확장 기능이 그곳에 저장됩니다. NAS의 나머지 데이터와 함께 백업하고 비공개로 유지하세요. 기본적으로 비밀번호 로그인이 켜져 있으며 기본 비밀번호나 고정 비밀번호는 패키징되어 있지 않습니다. 처음 시작하면 데이터 폴더 안의 .config/code-server/config.yaml에 무작위 비밀번호가 생성됩니다. 그곳에서 읽어 로그인하거나, 그 파일에서 변경한 뒤 앱을 다시 시작하세요. 비밀번호는 일반 HTTP를 통해 이 컨테이너와 데이터 폴더에 대한 편집기 및 터미널 전체 접근을 제공하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 확장 기능은 Open VSX에서 설치되며 인터넷에서 데이터를 가져올 수 있습니다."
+
+[ja-jp]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server は TerraMaster NAS のためのオープンソースのブラウザ版 VS Code です。Web ブラウザからファイル編集、統合ターミナル、拡張機能のインストールができます。code-server 公式コンテナイメージ（MIT ライセンス）でパッケージングされ、単一コンテナで完結し、外部データベースは不要です。TOS データフォルダがホームディレクトリ兼ワークスペースで、ファイル・設定・拡張機能が保存されます。NAS の他のデータと一緒にバックアップし、非公開に保ってください。既定でパスワードログインが有効で、既定パスワードや固定パスワードは同梱されていません。初回起動時にランダムなパスワードがデータフォルダ内の .config/code-server/config.yaml に生成されます。そこを読んでログインするか、そのファイルで変更してアプリを再起動してください。このパスワードは平文 HTTP 経由でこのコンテナとデータフォルダへのエディタ・ターミナルの全アクセスを与えるため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。拡張機能は Open VSX からインストールされ、インターネットからデータを取得する場合があります。"
+
+[de-de]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server ist quelloffenes VS Code im Browser für Ihr TerraMaster NAS: Bearbeiten Sie Dateien, nutzen Sie das integrierte Terminal und installieren Sie Erweiterungen aus Ihrem Webbrowser. Gepackt aus dem offiziellen code-server-Container-Image (MIT-Lizenz), ist ein einzelner Container eine vollständige Installation ohne externe Datenbank. Der TOS-Datenordner ist das Home-Verzeichnis und der Arbeitsbereich und enthält Ihre Dateien, Einstellungen und Erweiterungen; sichern Sie ihn mit den übrigen NAS-Daten und halten Sie ihn privat. Die Passwort-Anmeldung ist standardmäßig aktiviert, und es ist kein Standard- oder festes Passwort gepackt: Beim ersten Start wird ein zufälliges Passwort in .config/code-server/config.yaml im Datenordner erzeugt — lesen Sie es dort zum Anmelden oder ändern Sie es in dieser Datei und starten Sie die App neu. Das Passwort gibt vollen Editor- und Terminalzugriff auf diesen Container und den Datenordner über einfaches HTTP. Verwenden Sie es daher nur in einem vertrauenswürdigen LAN und geben Sie es niemals im Internet frei; Erweiterungen werden aus Open VSX installiert und können Daten aus dem Internet holen."
+
+[fr-fr]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server est VS Code open source dans le navigateur pour votre NAS TerraMaster : modifiez des fichiers, utilisez le terminal intégré et installez des extensions depuis votre navigateur web. Empaqueté à partir de l'image de conteneur officielle de code-server (licence MIT), un seul conteneur constitue une installation complète, sans base de données externe. Le dossier de données TOS est le répertoire personnel et l'espace de travail, contenant vos fichiers, paramètres et extensions ; sauvegardez-le avec le reste de vos données NAS et gardez-le privé. La connexion par mot de passe est activée par défaut et aucun mot de passe par défaut ou fixe n'est empaqueté : au premier démarrage, un mot de passe aléatoire est généré dans .config/code-server/config.yaml à l'intérieur du dossier de données — lisez-le là pour vous connecter, ou modifiez-le dans ce fichier et redémarrez l'application. Le mot de passe donne un accès complet à l'éditeur et au terminal de ce conteneur et du dossier de données en HTTP simple. Utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet ; les extensions s'installent depuis Open VSX et peuvent récupérer des données sur Internet."
+
+[it-it]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server è VS Code open source nel browser per il tuo NAS TerraMaster: modifica file, usa il terminale integrato e installa estensioni dal browser web. Confezionato dall'immagine container ufficiale di code-server (licenza MIT), un singolo container è un'installazione completa senza database esterno. La cartella dati TOS è la home directory e lo spazio di lavoro, e contiene file, impostazioni ed estensioni; eseguine il backup con il resto dei dati del NAS e mantienila privata. L'accesso con password è attivo per impostazione predefinita e nessuna password predefinita o fissa è confezionata: al primo avvio viene generata una password casuale in .config/code-server/config.yaml all'interno della cartella dati — leggila lì per accedere, oppure modificala in quel file e riavvia l'app. La password dà accesso completo a editor e terminale di questo container e della cartella dati tramite HTTP semplice, quindi usala solo su una LAN fidata e non esporla mai a Internet; le estensioni si installano da Open VSX e possono recuperare dati da Internet."
+
+[es-es]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server es VS Code de código abierto en el navegador para tu NAS TerraMaster: edita archivos, usa el terminal integrado e instala extensiones desde tu navegador web. Empaquetado desde la imagen de contenedor oficial de code-server (licencia MIT), un solo contenedor es una instalación completa sin necesidad de base de datos externa. La carpeta de datos de TOS es el directorio personal y el espacio de trabajo, con tus archivos, ajustes y extensiones; haz copia de seguridad con el resto de tus datos del NAS y mantenla privada. El inicio de sesión con contraseña está activado por defecto y no se empaqueta ninguna contraseña predeterminada o fija: en el primer arranque se genera una contraseña aleatoria en .config/code-server/config.yaml dentro de la carpeta de datos; léela allí para iniciar sesión o cámbiala en ese archivo y reinicia la aplicación. La contraseña da acceso completo al editor y al terminal de este contenedor y de la carpeta de datos por HTTP simple, así que úsala solo en una LAN de confianza y nunca la expongas a Internet; las extensiones se instalan desde Open VSX y pueden obtener datos de Internet."
+
+[hu-hu]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "A code-server nyílt forráskódú VS Code a böngészőben a TerraMaster NAS-hoz: szerkesszen fájlokat, használja a beépített terminált és telepítsen bővítményeket a webböngészőből. A hivatalos code-server konténerképből csomagolva (MIT-licenc) egyetlen konténer teljes telepítést ad, külső adatbázis nélkül. A TOS adatmappa a saját könyvtár és a munkaterület, amely a fájlokat, beállításokat és bővítményeket tartalmazza; készítsen róla biztonsági másolatot a NAS többi adatával együtt, és tartsa privátként. A jelszavas bejelentkezés alapértelmezés szerint be van kapcsolva, és nincs alapértelmezett vagy rögzített jelszó csomagolva: az első indításkor véletlenszerű jelszó jön létre az adatmappában lévő .config/code-server/config.yaml fájlban — olvassa el ott a bejelentkezéshez, vagy módosítsa abban a fájlban, és indítsa újra az alkalmazást. A jelszó teljes szerkesztő- és terminálhozzáférést ad ehhez a konténerhez és az adatmappához egyszerű HTTP-n keresztül, ezért csak megbízható LAN-on használja, és soha ne tegye elérhetővé az interneten; a bővítmények az Open VSX-ről települnek, és adatokat kérhetnek le az internetről."
+
+[pl-pl]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server to otwartoźródłowy VS Code w przeglądarce dla Twojego NAS TerraMaster: edytuj pliki, używaj zintegrowanego terminala i instaluj rozszerzenia z przeglądarki internetowej. Spakowany z oficjalnego obrazu kontenera code-server (licencja MIT), jeden kontener to kompletna instalacja bez zewnętrznej bazy danych. Folder danych TOS jest katalogiem domowym i obszarem roboczym, zawierającym pliki, ustawienia i rozszerzenia; wykonaj jego kopię zapasową wraz z pozostałymi danymi NAS i trzymaj go prywatnie. Logowanie hasłem jest domyślnie włączone i żadne domyślne ani stałe hasło nie jest spakowane: przy pierwszym uruchomieniu losowe hasło jest generowane w .config/code-server/config.yaml wewnątrz folderu danych — odczytaj je tam, aby się zalogować, albo zmień je w tym pliku i uruchom aplikację ponownie. Hasło daje pełny dostęp do edytora i terminala tego kontenera oraz folderu danych przez zwykły HTTP, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj go do Internetu; rozszerzenia instalują się z Open VSX i mogą pobierać dane z Internetu."
+
+[tr-tr]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server, TerraMaster NAS'ınız için tarayıcıda çalışan açık kaynaklı VS Code'dur: web tarayıcınızdan dosyaları düzenleyin, tümleşik terminali kullanın ve uzantılar yükleyin. Resmi code-server kapsayıcı görüntüsünden paketlenmiştir (MIT lisansı); tek kapsayıcı, harici veritabanı olmadan eksiksiz bir kurulumdur. TOS veri klasörü, dosyalarınızı, ayarlarınızı ve uzantılarınızı içeren ana dizin ve çalışma alanıdır; NAS verilerinizin geri kalanıyla birlikte yedekleyin ve gizli tutun. Parola ile giriş varsayılan olarak açıktır ve varsayılan ya da sabit bir parola paketlenmemiştir: ilk başlatmada veri klasörü içindeki .config/code-server/config.yaml dosyasında rastgele bir parola oluşturulur — giriş yapmak için oradan okuyun veya o dosyada değiştirip uygulamayı yeniden başlatın. Parola, düz HTTP üzerinden bu kapsayıcıya ve veri klasörüne düzenleyici ve terminal tam erişimi verir; bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın; uzantılar Open VSX'ten yüklenir ve internetten veri alabilir."
+
+[ru-ru]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server — это открытый VS Code в браузере для вашего NAS TerraMaster: редактируйте файлы, используйте встроенный терминал и устанавливайте расширения из веб-браузера. Упакован из официального контейнерного образа code-server (лицензия MIT); один контейнер — это полная установка без внешней базы данных. Папка данных TOS является домашним каталогом и рабочей областью и хранит ваши файлы, настройки и расширения; делайте её резервную копию вместе с остальными данными NAS и держите её в тайне. Вход по паролю включён по умолчанию, и никакой пароль по умолчанию или фиксированный пароль не упакован: при первом запуске случайный пароль создаётся в .config/code-server/config.yaml внутри папки данных — прочитайте его там для входа или измените в этом файле и перезапустите приложение. Пароль даёт полный доступ к редактору и терминалу этого контейнера и папки данных по обычному HTTP, поэтому используйте его только в доверенной локальной сети и никогда не открывайте в интернет; расширения устанавливаются из Open VSX и могут получать данные из интернета."
+
+[pt-pt]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "O code-server é o VS Code de código aberto no navegador para o seu NAS TerraMaster: edite ficheiros, use o terminal integrado e instale extensões a partir do navegador web. Empacotado a partir da imagem de contentor oficial do code-server (licença MIT), um único contentor é uma instalação completa sem base de dados externa. A pasta de dados TOS é o diretório pessoal e o espaço de trabalho, contendo os seus ficheiros, definições e extensões; faça cópia de segurança com o resto dos dados do NAS e mantenha-a privada. O início de sessão com palavra-passe está ativo por predefinição e nenhuma palavra-passe predefinida ou fixa está empacotada: no primeiro arranque é gerada uma palavra-passe aleatória em .config/code-server/config.yaml dentro da pasta de dados — leia-a aí para iniciar sessão ou altere-a nesse ficheiro e reinicie a aplicação. A palavra-passe dá acesso total ao editor e ao terminal deste contentor e da pasta de dados por HTTP simples, por isso use-a apenas numa LAN de confiança e nunca a exponha à Internet; as extensões instalam-se a partir do Open VSX e podem obter dados da Internet."
+
+[cs-cz]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server je open-source VS Code v prohlížeči pro váš NAS TerraMaster: upravujte soubory, používejte integrovaný terminál a instalujte rozšíření z webového prohlížeče. Zabalen z oficiálního kontejnerového obrazu code-server (licence MIT) je jeden kontejner kompletní instalací bez externí databáze. Datová složka TOS je domovský adresář a pracovní prostor obsahující vaše soubory, nastavení a rozšíření; zálohujte ji se zbytkem dat NAS a udržujte ji v soukromí. Přihlášení heslem je ve výchozím nastavení zapnuté a žádné výchozí ani pevné heslo není zabaleno: při prvním spuštění se vygeneruje náhodné heslo v .config/code-server/config.yaml uvnitř datové složky — přečtěte si ho tam pro přihlášení, nebo ho v tomto souboru změňte a aplikaci restartujte. Heslo poskytuje plný přístup k editoru a terminálu tohoto kontejneru a datové složky přes prosté HTTP, proto ho používejte pouze v důvěryhodné síti LAN a nikdy ho nevystavujte internetu; rozšíření se instalují z Open VSX a mohou stahovat data z internetu."
+
+[da-dk]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server er open source VS Code i browseren til din TerraMaster NAS: rediger filer, brug den integrerede terminal og installer udvidelser fra din webbrowser. Pakket fra det officielle code-server-containerimage (MIT-licens) er en enkelt container en komplet installation uden ekstern database. TOS-data-mappen er hjemmemappen og arbejdsområdet med dine filer, indstillinger og udvidelser; sikkerhedskopier den sammen med resten af dine NAS-data og hold den privat. Adgangskode-login er slået til som standard, og ingen standard- eller fast adgangskode er pakket: Ved første start genereres en tilfældig adgangskode i .config/code-server/config.yaml inde i datamappen — læs den der for at logge ind, eller ændr den i den fil og genstart appen. Adgangskoden giver fuld editor- og terminaladgang til denne container og datamappen over almindelig HTTP, så brug den kun på et betroet LAN og udstil den aldrig på internettet; udvidelser installeres fra Open VSX og kan hente data fra internettet."
+
+[nl-nl]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server is open-source VS Code in de browser voor uw TerraMaster NAS: bewerk bestanden, gebruik de geïntegreerde terminal en installeer extensies vanuit uw webbrowser. Verpakt vanuit de officiële code-server-containerimage (MIT-licentie) is één container een complete installatie zonder externe database. De TOS-gegevensmap is de homedirectory en werkruimte met uw bestanden, instellingen en extensies; maak er een back-up van met de rest van uw NAS-gegevens en houd hem privé. Inloggen met wachtwoord staat standaard aan en er is geen standaard- of vast wachtwoord verpakt: bij de eerste start wordt een willekeurig wachtwoord gegenereerd in .config/code-server/config.yaml in de gegevensmap — lees het daar om in te loggen, of wijzig het in dat bestand en start de app opnieuw. Het wachtwoord geeft volledige editor- en terminaltoegang tot deze container en de gegevensmap via gewone HTTP, dus gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet; extensies installeren vanuit Open VSX en kunnen gegevens van internet ophalen."
+
+[nb-no]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server er åpen kildekode VS Code i nettleseren for din TerraMaster NAS: rediger filer, bruk den integrerte terminalen og installer utvidelser fra nettleseren. Pakket fra det offisielle code-server-containerbildet (MIT-lisens) er én container en komplett installasjon uten ekstern database. TOS-datamappen er hjemmemappen og arbeidsområdet med filene, innstillingene og utvidelsene dine; sikkerhetskopier den sammen med resten av NAS-dataene og hold den privat. Passordpålogging er på som standard, og ingen standard- eller fast passord er pakket: Ved første oppstart genereres et tilfeldig passord i .config/code-server/config.yaml inne i datamappen — les det der for å logge inn, eller endre det i den filen og start appen på nytt. Passordet gir full editor- og terminaltilgang til denne containeren og datamappen over vanlig HTTP, så bruk det bare på et pålitelig LAN og eksponer det aldri for internett; utvidelser installeres fra Open VSX og kan hente data fra internett."
+
+[sv-se]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server är öppen källkod VS Code i webbläsaren för din TerraMaster NAS: redigera filer, använd den integrerade terminalen och installera tillägg från din webbläsare. Paketerad från den officiella code-server-containerbilden (MIT-licens) är en enda container en komplett installation utan extern databas. TOS-datamappen är hemkatalogen och arbetsytan med dina filer, inställningar och tillägg; säkerhetskopiera den med resten av dina NAS-data och håll den privat. Lösenordsinloggning är på som standard och inget standard- eller fast lösenord är paketerat: Vid första starten genereras ett slumpmässigt lösenord i .config/code-server/config.yaml inne i datamappen — läs det där för att logga in, eller ändra det i den filen och starta om appen. Lösenordet ger full redigerar- och terminalåtkomst till denna container och datamappen över vanlig HTTP, så använd det endast på ett betrott LAN och exponera det aldrig mot internet; tillägg installeras från Open VSX och kan hämta data från internet."
+
+[el-gr]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "Το code-server είναι ανοιχτού κώδικα VS Code στο πρόγραμμα περιήγησης για το TerraMaster NAS σας: επεξεργαστείτε αρχεία, χρησιμοποιήστε το ενσωματωμένο τερματικό και εγκαταστήστε επεκτάσεις από το πρόγραμμα περιήγησής σας. Συσκευασμένο από την επίσημη εικόνα κοντέινερ του code-server (άδεια MIT), ένα μόνο κοντέινερ είναι πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων. Ο φάκελος δεδομένων TOS είναι ο αρχικός κατάλογος και ο χώρος εργασίας, με τα αρχεία, τις ρυθμίσεις και τις επεκτάσεις σας· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS και κρατήστε τον ιδιωτικό. Η σύνδεση με κωδικό πρόσβασης είναι ενεργή από προεπιλογή και κανένας προεπιλεγμένος ή σταθερός κωδικός δεν είναι συσκευασμένος: στην πρώτη εκκίνηση δημιουργείται τυχαίος κωδικός στο .config/code-server/config.yaml μέσα στον φάκελο δεδομένων — διαβάστε τον εκεί για να συνδεθείτε ή αλλάξτε τον σε αυτό το αρχείο και επανεκκινήστε την εφαρμογή. Ο κωδικός δίνει πλήρη πρόσβαση επεξεργαστή και τερματικού σε αυτό το κοντέινερ και στον φάκελο δεδομένων μέσω απλού HTTP, οπότε χρησιμοποιήστε τον μόνο σε αξιόπιστο LAN και μην τον εκθέτετε ποτέ στο διαδίκτυο· οι επεκτάσεις εγκαθίστανται από το Open VSX και μπορεί να λαμβάνουν δεδομένα από το διαδίκτυο."
+
+[ro-ro]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server este VS Code open source în browser pentru NAS-ul dvs. TerraMaster: editați fișiere, folosiți terminalul integrat și instalați extensii din browserul web. Ambalat din imaginea oficială de container code-server (licență MIT), un singur container este o instalare completă fără bază de date externă. Folderul de date TOS este directorul personal și spațiul de lucru, cu fișierele, setările și extensiile dvs.; faceți o copie de rezervă împreună cu restul datelor NAS și păstrați-l privat. Autentificarea cu parolă este activată implicit și nicio parolă implicită sau fixă nu este ambalată: la prima pornire se generează o parolă aleatorie în .config/code-server/config.yaml din folderul de date — citiți-o acolo pentru a vă autentifica sau schimbați-o în acel fișier și reporniți aplicația. Parola oferă acces complet la editor și terminal pentru acest container și folderul de date prin HTTP simplu, așa că folosiți-o doar într-o rețea LAN de încredere și nu o expuneți niciodată la internet; extensiile se instalează din Open VSX și pot prelua date de pe internet."
+
+[th-th]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server คือ VS Code โอเพนซอร์สในเบราว์เซอร์สำหรับ TerraMaster NAS ของคุณ: แก้ไขไฟล์ ใช้เทอร์มินัลในตัว และติดตั้งส่วนขยายจากเว็บเบราว์เซอร์ บรรจุจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการของ code-server (สัญญาอนุญาต MIT) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก โฟลเดอร์ข้อมูล TOS คือโฮมไดเรกทอรีและพื้นที่ทำงาน เก็บไฟล์ การตั้งค่า และส่วนขยายของคุณ สำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือและเก็บไว้เป็นส่วนตัว การเข้าสู่ระบบด้วยรหัสผ่านเปิดอยู่โดยค่าเริ่มต้น และไม่มีรหัสผ่านเริ่มต้นหรือรหัสผ่านตายตัวบรรจุไว้: เมื่อเริ่มครั้งแรก รหัสผ่านแบบสุ่มจะถูกสร้างใน .config/code-server/config.yaml ภายในโฟลเดอร์ข้อมูล อ่านที่นั่นเพื่อเข้าสู่ระบบ หรือเปลี่ยนในไฟล์นั้นแล้วเริ่มแอปใหม่ รหัสผ่านให้สิทธิ์เข้าถึงตัวแก้ไขและเทอร์มินัลของคอนเทนเนอร์นี้และโฟลเดอร์ข้อมูลอย่างเต็มรูปแบบผ่าน HTTP ธรรมดา ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด ส่วนขยายติดตั้งจาก Open VSX และอาจดึงข้อมูลจากอินเทอร์เน็ต"
+
+[vi-vn]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server là VS Code mã nguồn mở trong trình duyệt cho NAS TerraMaster của bạn: chỉnh sửa tệp, dùng terminal tích hợp và cài tiện ích mở rộng từ trình duyệt web. Được đóng gói từ image container chính thức của code-server (giấy phép MIT), một container duy nhất là bản cài đặt hoàn chỉnh mà không cần cơ sở dữ liệu bên ngoài. Thư mục dữ liệu TOS là thư mục nhà và không gian làm việc, chứa tệp, cài đặt và tiện ích mở rộng của bạn; hãy sao lưu cùng phần còn lại của dữ liệu NAS và giữ riêng tư. Đăng nhập bằng mật khẩu được bật theo mặc định và không có mật khẩu mặc định hay cố định nào được đóng gói: khi khởi động lần đầu, mật khẩu ngẫu nhiên được tạo trong .config/code-server/config.yaml bên trong thư mục dữ liệu — đọc ở đó để đăng nhập, hoặc thay đổi trong tệp đó rồi khởi động lại ứng dụng. Mật khẩu cấp quyền truy cập đầy đủ vào trình soạn thảo và terminal của container này và thư mục dữ liệu qua HTTP thường, vì vậy chỉ dùng trên LAN đáng tin cậy và không bao giờ phơi ra internet; tiện ích mở rộng cài từ Open VSX và có thể lấy dữ liệu từ internet."
+
+[id-id]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server adalah VS Code sumber terbuka di browser untuk NAS TerraMaster Anda: edit file, gunakan terminal terintegrasi, dan instal ekstensi dari browser web Anda. Dikemas dari image kontainer resmi code-server (lisensi MIT), satu kontainer adalah instalasi lengkap tanpa database eksternal. Folder data TOS adalah direktori home dan ruang kerja, berisi file, pengaturan, dan ekstensi Anda; cadangkan bersama sisa data NAS Anda dan jaga tetap privat. Login kata sandi aktif secara default dan tidak ada kata sandi default atau tetap yang dikemas: pada start pertama kata sandi acak dibuat di .config/code-server/config.yaml di dalam folder data — baca di sana untuk login, atau ubah di file itu dan mulai ulang aplikasi. Kata sandi memberikan akses editor dan terminal penuh ke kontainer ini dan folder data melalui HTTP biasa, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet; ekstensi diinstal dari Open VSX dan dapat mengambil data dari internet."
+
+[ar-sa]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server هو VS Code مفتوح المصدر في المتصفح لجهاز TerraMaster NAS الخاص بك: حرّر الملفات واستخدم الطرفية المدمجة وثبّت الإضافات من متصفح الويب. مُعبّأ من صورة حاوية code-server الرسمية (رخصة MIT)، وحاوية واحدة هي تثبيت كامل دون الحاجة إلى قاعدة بيانات خارجية. مجلد بيانات TOS هو الدليل الرئيسي ومساحة العمل، ويحتوي على ملفاتك وإعداداتك وإضافاتك؛ انسخه احتياطيًا مع بقية بيانات NAS واحتفظ به خاصًا. تسجيل الدخول بكلمة مرور مفعّل افتراضيًا ولا توجد كلمة مرور افتراضية أو ثابتة مُعبّأة: عند أول بدء تُنشأ كلمة مرور عشوائية في .config/code-server/config.yaml داخل مجلد البيانات — اقرأها هناك لتسجيل الدخول، أو غيّرها في ذلك الملف وأعد تشغيل التطبيق. تمنح كلمة المرور وصولًا كاملًا إلى المحرر والطرفية لهذه الحاوية ومجلد البيانات عبر HTTP عادي، لذا استخدمها فقط على شبكة محلية موثوقة ولا تعرّضها أبدًا للإنترنت؛ تُثبّت الإضافات من Open VSX وقد تجلب بيانات من الإنترنت."
+
+[he-il]
+name = "code-server"
+auth = "__PUBLISHER__"
+descript = "code-server הוא VS Code בקוד פתוח בדפדפן עבור ה-TerraMaster NAS שלך: ערוך קבצים, השתמש במסוף המשולב והתקן הרחבות מדפדפן האינטרנט. ארוז מתמונת המכולה הרשמית של code-server (רישיון MIT), מכולה אחת היא התקנה מלאה ללא צורך במסד נתונים חיצוני. תיקיית הנתונים של TOS היא ספריית הבית וסביבת העבודה, ומכילה את הקבצים, ההגדרות וההרחבות שלך; גבה אותה עם שאר נתוני ה-NAS ושמור עליה פרטית. כניסה באמצעות סיסמה מופעלת כברירת מחדל ולא ארוזה סיסמת ברירת מחדל או סיסמה קבועה: בהפעלה הראשונה נוצרת סיסמה אקראית ב-.config/code-server/config.yaml בתוך תיקיית הנתונים — קרא אותה שם כדי להיכנס, או שנה אותה בקובץ זה והפעל מחדש את האפליקציה. הסיסמה מעניקה גישה מלאה לעורך ולמסוף של מכולה זו ותיקיית הנתונים דרך HTTP רגיל, לכן השתמש בה רק ברשת LAN מהימנה ולעולם אל תחשוף אותה לאינטרנט; הרחבות מותקנות מ-Open VSX ועשויות להביא נתונים מהאינטרנט."

@@ -1,0 +1,80 @@
+version: "3.8"
+
+services:
+  code-server-fe2131art:
+    # Official code-server image, latest stable release
+    # v4.149.0 (image tag 4.149.0; VS Code running on a
+    # remote server and accessed through the browser,
+    # MIT license, port 8080). This is the image the
+    # code-server project itself publishes on Docker Hub
+    # as codercom/code-server (ci/release-image/
+    # docker-bake.hcl sets DOCKER_REGISTRY to
+    # docker.io/codercom/code-server and builds the
+    # default debian-13 target for linux/amd64 and
+    # linux/arm64; docs/install.md documents the same
+    # image and its amd64/arm64 support).
+    image: codercom/code-server:4.149.0
+    container_name: code-server-fe2131art
+    hostname: code-server
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder is the container user's home
+      # directory and the opened workspace (the image
+      # Entrypoint ends with "." and WorkingDir is
+      # /home/coder). Upstream's Docker example mounts
+      # .local, .config and a project folder separately;
+      # mounting the one TOS data folder on /home/coder
+      # keeps all three (settings and extensions under
+      # .local, the code-server config under .config,
+      # and your files) in that single folder. Back it
+      # up with the rest of the NAS data and keep it
+      # private: it holds your files and the login
+      # password (see below).
+      - /Volume1/DockerAppData/code-server-fe2131art/data:/home/coder
+    # Web interface (code-server listens on port 8080
+    # inside the container; the image Entrypoint passes
+    # --bind-addr 0.0.0.0:8080).
+    ports:
+      - "18140:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override — the image runs as its own
+    # built-in non-root user (uid 1000, "coder") as
+    # upstream ships it, and its entrypoint runs fixuid
+    # for that user. No command: override — the image's
+    # own Entrypoint starts code-server on 8080 with
+    # the home directory as the workspace. No external
+    # database is needed: code-server is a single
+    # container with flat-file state in the home folder.
+    #
+    # Authentication: password authentication is on by
+    # default and no default or fixed password is
+    # packaged. On first start code-server generates a
+    # random password and writes it to
+    # .config/code-server/config.yaml inside the TOS
+    # data folder; read it there to log in, and change
+    # it in that file (then restart the app) if you
+    # want your own. The password grants full editor
+    # and terminal access to this container and the
+    # data folder (the image also grants its user
+    # passwordless sudo inside the container, as
+    # upstream ships it), and TOS serves the app over
+    # plain HTTP, so the .lang says to use it only on a
+    # trusted LAN and never expose it to the internet,
+    # in all 26 languages. Extensions are installed
+    # from the Open VSX registry and may fetch data
+    # from the internet.
+    healthcheck:
+      # The image ships no HEALTHCHECK; wget is in the
+      # debian base. Probe /healthz on loopback with
+      # proxy variables unset so they cannot divert it.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget --no-verbose --tries=1 --spider http://127.0.0.1:8080/healthz || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+x-app-meta:
+  web:
+    port: 18140
+    protocol: http
