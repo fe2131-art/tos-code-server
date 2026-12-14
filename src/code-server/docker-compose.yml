@@ -15,21 +15,23 @@ services:
     # image and its amd64/arm64 support).
     image: codercom/code-server:4.149.0
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000.
+    user: "1000"
     hostname: code-server
     restart: unless-stopped
+    # The TOS data folder is the container user's home
+    # directory and the opened workspace (the image
+    # Entrypoint ends with "." and WorkingDir is
+    # /home/coder). Upstream's Docker example mounts
+    # .local, .config and a project folder separately;
+    # mounting the one TOS data folder on /home/coder
+    # keeps all three (settings and extensions under
+    # .local, the code-server config under .config,
+    # and your files) in that single folder. Back it
+    # up with the rest of the NAS data and keep it
+    # private: it holds your files and the login
+    # password (see below).
     volumes:
-      # The TOS data folder is the container user's home
-      # directory and the opened workspace (the image
-      # Entrypoint ends with "." and WorkingDir is
-      # /home/coder). Upstream's Docker example mounts
-      # .local, .config and a project folder separately;
-      # mounting the one TOS data folder on /home/coder
-      # keeps all three (settings and extensions under
-      # .local, the code-server config under .config,
-      # and your files) in that single folder. Back it
-      # up with the rest of the NAS data and keep it
-      # private: it holds your files and the login
-      # password (see below).
       - /Volume1/DockerAppData/__APP_ID__/data:/home/coder
     # Web interface (code-server listens on port 8080
     # inside the container; the image Entrypoint passes
@@ -38,7 +40,7 @@ services:
       - "18140:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: override — the image runs as its own
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image runs as its own
     # built-in non-root user (uid 1000, "coder") as
     # upstream ships it, and its entrypoint runs fixuid
     # for that user. No command: override — the image's
